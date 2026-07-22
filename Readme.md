@@ -20,7 +20,7 @@ Besides implementing the control logic, the main challenges were limiting cable 
 1. Manually adjust the DC motor speed with a first potentiometer
 2. Move the brush on the paper using a second potentiometer connected to the servo motor
 3. Press the push button. The controller starts the DC motor and changes its direction after each activation to reduce cable twisting
-4. The DC motor rotates for 1.5 s to draw an arc or can be stopped also by pressing the push button
+4. The DC motor rotates for 1.5 seconds to draw an arc or can be stopped also by pressing the push button
 
 
 
@@ -28,16 +28,16 @@ Besides implementing the control logic, the main challenges were limiting cable 
 
 Included in the Arduino Starter Kit:
 - Arduino Uno R4 wifi
-- DC motor
-- H-Bridge
+- DC motor - quantity: 1
+- H-Bridge - quantity: 1
 - 10kOhm potentiometers - quantity: 2
-- servo motor
+- servo motor - quantity: 1
 - 100 uF capacitors - quantity: 2
-- push button
-- 10 kOhm resistor
+- push button - quantity: 1
+- 10 kOhm resistor - quantity: 1
 
 Not included in the Starter Kit:
-- 9V battery
+- 9V battery - quantity: 1
 - crane-shape structure (can be built using recycled boxes and a counterweight)
 
 
@@ -65,10 +65,10 @@ Not included in the Starter Kit:
 
 ## Design challenges
 
-1. Use only the starter kit material -> the DC motor is not ideal for this use
+1. Limitations given by the Starter Kit material, as the DC motor is not ideal for this use
 - its speed can be dangerous, tuning was neccessary for both speed and operating time
 - the DC motor is operating at a speed close to the minimum to move, not ideal operating conditions for this type of motor
-- to avoid an eccessive speed (too low or too high) some tuning was needed, and for safety reasons, the motor speed can be adjusted with the potentiometer within a limited range
+- to avoid an eccessive speed (too low or too high), the motor speed can be adjusted with the potentiometer only within a limited range
 2. The rotation of the system servo+brush is limited by the length of the servo's cables connecting to the breadboard. To mitigate cable twisting, the DC motor changes automatically direction after every use, so to twist and untwist
 
 
